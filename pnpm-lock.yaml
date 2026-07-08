@@ -16,7 +16,7 @@ importers:
         version: 16.2.10(@mdx-js/loader@3.1.1)(@mdx-js/react@3.1.1(@types/react@19.2.17)(react@19.2.7))
       '@once-ui-system/core':
         specifier: latest
-        version: 1.7.11(@types/react@19.2.17)(next@16.2.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(sass@1.101.0))(react-dom@19.2.7(react@19.2.7))(react-is@19.2.7)(react@19.2.7)(redux@5.0.1)(sass@1.101.0)(sharp@0.34.5)
+        version: 1.7.12(@types/react@19.2.17)(next@16.2.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(sass@1.101.0))(react-dom@19.2.7(react@19.2.7))(react-is@19.2.7)(react@19.2.7)(redux@5.0.1)(sass@1.101.0)(sharp@0.34.5)
       classnames:
         specifier: ^2.5.1
         version: 2.5.1
@@ -42,8 +42,8 @@ importers:
         specifier: ^19.2.3
         version: 19.2.7(react@19.2.7)
       react-icons:
-        specifier: ^5.5.0
-        version: 5.7.0(react@19.2.7)
+        specifier: 5.5.0
+        version: 5.5.0(react@19.2.7)
       sass:
         specifier: ^1.86.3
         version: 1.101.0
@@ -455,8 +455,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@once-ui-system/core@1.7.11':
-    resolution: {integrity: sha512-zdbdq6iWZfgV7sL0HP6MySwIIgPzsayilaN0Cn4BXuBWDg2yneK/WnUwL5XxB1D9K0Cx8BWLiK4ZBdbIpjlbxQ==}
+  '@once-ui-system/core@1.7.12':
+    resolution: {integrity: sha512-9+5R5tCyr4Od6JVxAQExY0GMyLWOtGjcpUxoMhknXTUiLEvj9PBNTSAsFEE6ujeahMfnESLD/jM+tvTN4nFQ2g==}
     peerDependencies:
       next: '>=15.5'
       react: '>=18'
@@ -1363,6 +1363,11 @@ packages:
     peerDependencies:
       react: ^19.2.7
 
+  react-icons@5.5.0:
+    resolution: {integrity: sha512-MEFcXdkP3dLo8uumGI5xN3lDFNsRtrjbOEKDLD7yv76v4wpnEq2Lt2qeHaQOr34I/wPN3s3+N08WkQ+CW37Xiw==}
+    peerDependencies:
+      react: '*'
+
   react-icons@5.7.0:
     resolution: {integrity: sha512-LBLy340Rzqy6+/yVhZKT3B/QpP1BZaesGqasf09HPOBzRarcDIFH0WwXlXQfE7q7ipxK4MSiC5DIBWURCny6fw==}
     peerDependencies:
@@ -1959,7 +1964,7 @@ snapshots:
   '@next/swc-win32-x64-msvc@16.2.10':
     optional: true
 
-  '@once-ui-system/core@1.7.11(@types/react@19.2.17)(next@16.2.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(sass@1.101.0))(react-dom@19.2.7(react@19.2.7))(react-is@19.2.7)(react@19.2.7)(redux@5.0.1)(sass@1.101.0)(sharp@0.34.5)':
+  '@once-ui-system/core@1.7.12(@types/react@19.2.17)(next@16.2.10(react-dom@19.2.7(react@19.2.7))(react@19.2.7)(sass@1.101.0))(react-dom@19.2.7(react@19.2.7))(react-is@19.2.7)(react@19.2.7)(redux@5.0.1)(sass@1.101.0)(sharp@0.34.5)':
     dependencies:
       '@floating-ui/react-dom': 2.1.8(react-dom@19.2.7(react@19.2.7))(react@19.2.7)
       classnames: 2.5.1
@@ -3051,6 +3056,10 @@ snapshots:
     dependencies:
       react: 19.2.7
       scheduler: 0.27.0
+
+  react-icons@5.5.0(react@19.2.7):
+    dependencies:
+      react: 19.2.7
 
   react-icons@5.7.0(react@19.2.7):
     dependencies:
