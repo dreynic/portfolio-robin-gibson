@@ -1,0 +1,8 @@
+allowBuilds:
+  '@biomejs/biome': true
+  '@parcel/watcher': true
+  sharp: true
+ignoredBuiltDependencies:
+  - '@biomejs/biome'
+  - '@parcel/watcher'
+  - sharp

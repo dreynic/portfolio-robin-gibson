@@ -1,0 +1,64 @@
+---
+title: "AHM Internal Portal — Parking & Vehicle Management System"
+publishedAt: "2026-06-01"
+summary: "Built 2 of 6 modules for an internal portal used by 20,000+ employees at PT Astra Honda Motor. Automated a 2-hour manual NQI calculation process and shipped with 70 test cases."
+images:
+  - "/images/projects/ahm-internal-portal/VRS002.jpg"
+  - "/images/projects/ahm-internal-portal/VRS003.jpg"
+team:
+  - name: "Robin Gibson"
+    role: "Fullstack Developer Intern"
+    avatar: "/images/avatar.jpg"
+    linkedIn: "https://www.linkedin.com/in/robin-gibson-se"
+---
+
+## Overview
+
+During my internship at PT Astra Honda Motor (AHM), I worked on the company's Internal Portal — a parking permit and vehicle management system serving **20,000+ users** across multiple divisions. I was responsible for building 2 of the system's 6 core modules, handling everything from database schema design to the frontend interface.
+
+The stack was Java Spring Framework on the backend with a layered controller-service-repository architecture, Oracle DB for data storage, and HTML/CSS/JavaScript on the frontend. No frameworks on the client side — just clean, standards-based markup and scripting.
+
+## What I Built
+
+### NQI Calculation Module
+
+The Net Quality Income (NQI) module was the most impactful piece. Before this existed, the NQI calculation was done **manually — a process that took around 2 hours** and was prone to human error from manual data entry. I designed and built the automated version end-to-end:
+
+- Defined the calculation logic in the service layer, mapping business rules to code
+- Built the interface for data input and result display
+- Eliminated calculation errors that came from manual input
+- Cut a 2-hour process down to something that runs in seconds
+
+### Parking Permit & Vehicle Management Module
+
+The second module handled parking permit applications and vehicle registration for employees across AHM's divisions. This involved:
+
+- Multi-step forms for permit applications with validation
+- Vehicle data management tied to employee records
+- Status tracking for permit approvals through the administrative chain
+
+## Database & Interface Design
+
+Beyond building modules, I also designed the foundational pieces that other modules depended on:
+
+- Designed the interface for **2 new applications** within the portal
+- Created **3 new database tables** in Oracle DB, including their relationships and constraints
+- Made sure all new interfaces and schema followed AHM's internal standards and naming conventions
+
+## Testing
+
+Wrote and executed **70 test cases** across three levels:
+
+- **Unit tests** — validating individual service methods and calculation logic
+- **Integration tests** — verifying controller-service-repository communication and database operations
+- **System tests** — end-to-end user flow testing to make sure everything worked together
+
+This testing effort supported a smooth handoff to production with no critical bugs at launch.
+
+## Tech Stack
+
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Java (Spring Framework) — controller-service-repository architecture
+- **Database:** Oracle DB
+- **Testing:** Unit, Integration, and System testing (70 test cases)
+- **Methodology:** Waterfall SDLC
